@@ -1,1 +1,6 @@
-Welcome to the evolutionary_algorithms wiki!
+# Responsabilities
+
+* Writing EA Algorithms - Harun & Alexandros & Matin
+* Generate the graphs/ statistics - Popi
+* Writing the paper - Alexandros
+* evoman_wrapper - Alex
